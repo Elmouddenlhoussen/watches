@@ -1,0 +1,247 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Watch Collections</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+<div class="container">
+<a class="logo" href="#">Watch</a>
+<nav class="nav" id="nav">
+<button class="nav__close" id="navClose" aria-label="Close menu">×</button>
+<a href="#featured">Featured</a>
+<a href="#story">Our Story</a>
+<a href="#products">Products</a>
+</nav>
+<div class="header__actions">
+    <button id="themeToggle" class="btn btn--ghost" aria-label="Toggle theme">🌙</button>
+    <button id="cartButton" class="cart-button" aria-label="Open cart" data-count="0">
+        <span class="cart-button__icon">🛒</span>
+        <span class="cart-button__badge" id="cartCount">0</span>
+    </button>
+    <button id="navOpen" class="nav__open" aria-label="Open menu">☰</button>
+</div>
+</div>
+</header>
+<main>
+<section class="hero">
+<div class="container hero__grid">
+<aside class="hero__aside">
+<ul>
+<li><a href="#">HOME</a></li>
+<li><a href="#featured">FEATURED</a></li>
+<li><a href="#products">PRODUCTS</a></li>
+</ul>
+</aside>
+<div class="hero__copy">
+<p class="eyebrow">New Watch</p>
+<h1>Collections B720</h1>
+<p class="subtitle">Latest arrival of the new imported watches with modern design.</p>
+<div class="price tag">12450 MAD</div>
+<div class="cta">
+    <button class="btn">Discover</button>
+    <button class="btn btn--primary add-to-cart" data-id="hero" data-name="B720 Skeleton" data-price="1245" data-image="assets/images/hero.JPG">Add to cart</button>
+</div>
+</div>
+<div class="hero__media">
+            <div class="frame" aria-hidden="false">
+<img src="assets/images/hero.JPG" alt="Skeleton watch">
+            </div>
+</div>
+</div>
+<section class="info-sections">
+<div class="container info-grid">
+<article id="about" class="info-card"><h3>About</h3><p>We design and assemble modern watches focused on precision and everyday comfort. Our studio blends engineering with craftsmanship to create timeless pieces.</p></article>
+<article id="careers" class="info-card"><h3>Careers</h3><p>We’re always looking for talented designers, engineers, and storytellers. Send your portfolio and resume to careers@example.com.</p></article>
+<article id="press" class="info-card"><h3>Press</h3><p>For press inquiries and media assets, contact press@example.com. Brand kit and product photos are available upon request.</p></article>
+<article id="stores" class="info-card"><h3>Stores</h3><p>Visit our flagship store downtown and our partner retailers worldwide. Store locator coming soon.</p></article>
+<article id="help" class="info-card"><h3>Help Center</h3><p>Find answers to common questions about orders, products, and account management in our help center.</p></article>
+<article id="warranty" class="info-card"><h3>Warranty</h3><p>All watches include a 24‑month limited warranty covering manufacturing defects. Register your watch to activate coverage.</p></article>
+<article id="shipping" class="info-card"><h3>Shipping</h3><p>We ship worldwide. Standard shipping 3–7 days, express 1–3 days. Free shipping on orders over 2000 MAD.</p></article>
+<article id="returns" class="info-card"><h3>Returns</h3><p>Unworn items may be returned within 30 days for a full refund. Start a return from your order page.</p></article>
+</div>
+</section>
+
+<section id="featured" class="featured">
+<div class="container">
+<h2 class="section-title">Featured</h2>
+<div class="card-row">
+<article class="card" data-id="f1" data-name="Automatic" data-price="2600" data-image="assets/images/product-1.jpg">
+<img src="assets/images/product-1.jpg" alt="watch">
+<h3>Automatic</h3>
+<p>2600 MAD</p>
+<button class="btn add-to-cart">Add to cart</button>
+</article>
+<article class="card" data-id="f2" data-name="Minimal" data-price="2200" data-image="assets/images/product-2.jpg">
+<img src="assets/images/product-2.jpg" alt="watch">
+<h3>Minimal</h3>
+<p>2200 MAD</p>
+<button class="btn add-to-cart">Add to cart</button>
+</article>
+<article class="card" data-id="f3" data-name="Rose Gold" data-price="3400" data-image="assets/images/product-3.jpg">
+<img src="assets/images/product-3.jpg" alt="watch">
+<h3>Rose Gold</h3>
+<p>3400 MAD</p>
+<button class="btn add-to-cart">Add to cart</button>
+</article>
+<article class="card" data-id="f4" data-name="Classic" data-price="1990" data-image="assets/images/product-4.JPG">
+<img src="assets/images/product-4.JPG" alt="watch">
+<h3>Classic</h3>
+<p>1990 MAD</p>
+<button class="btn add-to-cart">Add to cart</button>
+</article>
+</div>
+</div>
+</section>
+
+<section id="story" class="story">
+<div class="container grid">
+<div class="story__media">
+<div class="frame frame--large" aria-hidden="false">
+<img src="assets/images/story.jpg" alt="watch">
+</div>
+</div>
+<div class="story__copy">
+<p class="eyebrow">Our Story</p>
+<h2>Inspirational Watch of this year</h2>
+<p>We craft timepieces that combine engineering excellence with refined aesthetics. Every detail is considered.</p>
+<button class="btn">Discover</button>
+</div>
+</div>
+</section>
+
+<section id="products" class="products">
+<div class="container">
+<h2 class="section-title">Products</h2>
+<div class="product-grid">
+<article class="product" data-id="p1" data-name="Silverline" data-price="3100" data-image="assets/images/product-1.jpg">
+<img src="assets/images/product-1.jpg" alt="watch">
+<h3>Silverline</h3>
+<p>3100 MAD</p>
+<button class="btn add-to-cart">Add to cart</button>
+</article>
+<article class="product" data-id="p2" data-name="Urban 09" data-price="2800" data-image="assets/images/product-2.jpg">
+<img src="assets/images/product-2.jpg" alt="watch">
+<h3>Urban 09</h3>
+<p>2800 MAD</p>
+<button class="btn add-to-cart">Add to cart</button>
+</article>
+<article class="product" data-id="p3" data-name="Jewel MR" data-price="4550" data-image="assets/images/product-3.jpg">
+<img src="assets/images/product-3.jpg" alt="watch">
+<h3>Jewel MR</h3>
+<p>4550 MAD</p>
+<button class="btn add-to-cart">Add to cart</button>
+</article>
+<article class="product" data-id="p4" data-name="Monochrome" data-price="2300" data-image="assets/images/product-4.JPG">
+<img src="assets/images/product-4.JPG" alt="watch">
+<h3>Monochrome</h3>
+<p>2300 MAD</p>
+<button class="btn add-to-cart">Add to cart</button>
+</article>
+<article class="product" data-id="p5" data-name="Vintage" data-price="3650" data-image="assets/images/product-5.jpg">
+<img src="assets/images/product-5.jpg" alt="watch">
+<h3>Vintage</h3>
+<p>3650 MAD</p>
+<button class="btn add-to-cart">Add to cart</button>
+</article>
+<article class="product" data-id="p6" data-name="Darkmode" data-price="3900" data-image="assets/images/product-6.jpg">
+<img src="assets/images/product-6.jpg" alt="watch">
+<h3>Darkmode</h3>
+<p>3900 MAD</p>
+<button class="btn add-to-cart">Add to cart</button>
+</article>
+</div>
+</div>
+</section>
+
+<section class="testimonials">
+<div class="container testimonials__grid">
+<div class="testimonials__copy">
+<div class="quote-mark">“</div>
+<p>They are the best watches that exist, never have an issue with the fancy metal and finish, with a very comfortable price and boutique with the warranty you receive, they are always attentive to your questions.</p>
+<p class="muted">March 21, 2021</p>
+<div class="author"><img class="avatar" src="assets/images/avatar-lee.jpg" alt="customer"> <div><strong>Lee Crow</strong><div class="muted small">Director of company</div></div></div>
+<div class="dots"><span></span><span></span><span></span></div>
+</div>
+<div class="testimonial__media">
+<div class="image-offset">
+<img src="assets/images/footer.JPG" alt="watch on wrist">
+</div>
+</div>
+</div>
+</section>
+</main>
+<div id="cartBackdrop" class="cart-backdrop" aria-hidden="true"></div>
+<aside id="cartPanel" class="cart-panel" aria-hidden="true">
+    <div class="cart-panel__header">
+        <h3>Your Cart</h3>
+        <button id="cartClose" class="nav__close" aria-label="Close cart">×</button>
+    </div>
+    <ul id="cartItems" class="cart-items"></ul>
+    <div class="cart-panel__footer">
+        <div class="cart-total"><span>Total</span><strong id="cartTotal">0 MAD</strong></div>
+        <a class="btn btn--primary" href="#">View cart</a>
+    </div>
+</aside>
+<footer class="footer">
+    <div class="container footer__grid">
+        <div class="footer__brand">
+            <a class="logo" href="#">Watch</a>
+            <p class="footer__desc">Premium timepieces blending engineering and design for everyday elegance.</p>
+            <div class="footer__socials">
+                <a href="https://www.instagram.com/elmouddenlhoussin/" aria-label="Instagram" class="social" target="_blank" rel="noopener noreferrer">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor"/><path d="M16 12.5C16 14.433 14.433 16 12.5 16C10.567 16 9 14.433 9 12.5C9 10.567 10.567 9 12.5 9C14.433 9 16 10.567 16 12.5Z" stroke="currentColor"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+                </a>
+                <a href="https://www.facebook.com/mbark.akadir/" aria-label="Facebook" class="social" target="_blank" rel="noopener noreferrer">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M14 9h3V6h-3c-1.7 0-3 1.3-3 3v2H8v3h3v7h3v-7h3l1-3h-4V9c0-.6.4-1 1-1Z" fill="currentColor"/></svg>
+                </a>
+            </div>
+        </div>
+        <nav class="footer__links">
+            <h4 class="footer__title">Company</h4>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#careers">Careers</a></li>
+                <li><a href="#press">Press</a></li>
+                <li><a href="#stores">Stores</a></li>
+            </ul>
+        </nav>
+
+        <nav class="footer__links">
+            <h4 class="footer__title">Support</h4>
+            <ul>
+                <li><a href="#help">Help Center</a></li>
+                <li><a href="#warranty">Warranty</a></li>
+                <li><a href="#shipping">Shipping</a></li>
+                <li><a href="#returns">Returns</a></li>
+            </ul>
+        </nav>
+        <div class="footer__newsletter">
+            <h4 class="footer__title">Newsletter</h4>
+            <p class="footer__desc">Join for launches and exclusive offers.</p>
+            <form class="newsletter" action="#" method="post" onsubmit="return false;">
+                <input class="input" type="email" placeholder="Enter your email" aria-label="Email">
+                <button class="btn btn--primary" type="submit">Subscribe</button>
+            </form>
+        </div>
+    </div>
+    <div class="footer__bar">
+        <div class="container">
+            <p>© 2025 Watch — All rights reserved.</p>
+            <ul class="footer__legal">
+                <li><a href="#">Privacy</a></li>
+                <li><a href="#">Terms</a></li>
+                <li><a href="#">Cookies</a></li>
+            </ul>
+        </div>
+    </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
